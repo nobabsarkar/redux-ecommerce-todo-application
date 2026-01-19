@@ -1,7 +1,12 @@
 import { configureStore } from "@reduxjs/toolkit";
+import productReducer from "./features/products/productSlice";
+import cartReducer from "./features/carts/cartSlice";
 
 export const store = configureStore({
-  reducer: {},
+  reducer: {
+    products: productReducer,
+    carts: cartReducer,
+  },
 });
 
 // Infer the `RootState` and `AppDispatch` types from the store itself
